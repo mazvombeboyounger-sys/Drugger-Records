@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Admin | Drugger Records</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+.wrap{max-width:1100px;margin:auto;padding:24px 16px;display:grid;grid-template-columns:360px 1fr;gap:28px;align-items:start}
+.panel{background:var(--panel);border:1px solid var(--line);padding:20px;display:grid;gap:14px}
+#list{list-style:none;display:grid;gap:8px}
+#list li{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;border:1px solid var(--line);padding:8px;animation:rise .4s both}
+#list img{width:64px;height:64px;object-fit:contain;background:#e8e6e2}
+.acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.acts button{border:1px solid var(--line);padding:5px 10px;font-size:11px}
+.acts button:hover{border-color:var(--ink)}
+#preview{width:120px;background:#e8e6e2}
+.check{display:flex;align-items:center;gap:8px}.check input{width:18px;height:18px}
+.side{display:grid;gap:20px}
+@media(max-width:800px){.wrap{grid-template-columns:1fr}#list li{grid-template-columns:56px 1fr}.acts{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="index.html">DRUGGER<span>RECORDS</span></a>
+  <div class="actions"><a href="index.html">View shop</a><button id="logout" class="btn">LOG OUT</button></div>
+</header>
+<main class="wrap" id="app" hidden>
+  <div class="side">
+    <form class="panel" id="product">
+      <h2 id="formTitle">ADD PRODUCT</h2>
+      <label>Image (JPG, PNG or WebP)<input type="file" name="image" accept="image/jpeg,image/png,image/webp"></label>
+      <img id="preview" alt="Selected product" hidden>
+      <label>Name<input name="name" required maxlength="80"></label>
+      <label>Description<textarea name="description" rows="4" required maxlength="600"></textarea></label>
+      <label>Price (US$)<input name="price" type="number" min="0.01" max="100000" step="0.01" required></label>
+      <label>Category<input name="category" required maxlength="40" list="cats"></label>
+      <datalist id="cats"></datalist>
+      <label class="check"><input type="checkbox" name="available" checked> Available (in stock)</label>
+      <p class="err" role="alert"></p>
+      <button class="btn solid">SAVE PRODUCT</button>
+      <button type="button" class="btn" id="cancel" hidden>CANCEL EDIT</button>
+    </form>
+    <form class="panel" id="password">
+      <h2>CHANGE PASSWORD</h2>
+      <label>Current password<input name="current" type="password" required autocomplete="current-password"></label>
+      <label>New password (10+ characters)<input name="next" type="password" required minlength="10" autocomplete="new-password"></label>
+      <label>Repeat new password<input name="again" type="password" required minlength="10" autocomplete="new-password"></label>
+      <p class="err" role="alert"></p>
+      <button class="btn">UPDATE PASSWORD</button>
+    </form>
+  </div>
+  <section>
+    <div class="head"><h2>ALL PRODUCTS (<span id="n">0</span>)</h2><button class="btn" id="csv">DOWNLOAD SUBSCRIBERS</button></div>
+    <ul id="list"></ul>
+  </section>
+</main>
+<script src="supabase.js"></script>
+<script src="config.js"></script>
+<script src="common.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

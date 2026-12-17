@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drugger Records | Harare streetwear</title>
+<meta name="description" content="Drugger Records merch from Harare, Zimbabwe. Order on WhatsApp.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#home" aria-label="Drugger Records home">DRUGGER<span>RECORDS</span></a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  <nav class="links">
+    <a href="#home" class="on">Home</a><a href="#shop">Shop</a><a href="#about">About</a><a href="#lookbook">Lookbook</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="actions">
+    <button class="ico" id="searchBtn" aria-label="Search products"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+    <button class="login" id="loginBtn"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg><span>Login</span></button>
+    <button class="ico" id="cartBtn" aria-label="Open cart"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.5 11h10L20 7H6"/><circle cx="9" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg><b id="count">0</b></button>
+  </div>
+  <form class="search" id="search" hidden><input type="search" placeholder="Search products" aria-label="Search products"></form>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <p class="eyebrow">STREETWEAR <span>ESSENTIALS</span></p>
+    <h1><span>DRUGGER</span><span>RECORDS</span></h1>
+    <p class="tag">WEAR YOUR SOUND</p>
+    <p class="blurb">More than just merch.<br>A statement. A movement.<br>Straight out of Harare.</p>
+    <a class="btn" href="#shop">SHOP NOW <em>→</em></a>
+    <div class="dots" role="tablist" aria-label="Featured item">
+      <button class="on">01</button><button>02</button><button>03</button>
+    </div>
+  </div>
+  <div class="hero-art">
+    <img class="slide on" src="cut-shirt.png" alt="Drugger Records long sleeve T-shirt">
+    <img class="slide small" src="cut-beanie.png" alt="Camo beanie">
+    <img class="slide small" src="cut-cap.png" alt="Camo cap">
+  </div>
+  <aside class="hero-side">
+    <figure><img id="sideImg" src="look1.jpg" alt=""></figure>
+    <h3 id="sideName">SKYLINE LONG SLEEVE</h3>
+    <p id="sideColour">White / Black</p>
+    <p>DROP 001</p>
+    <button class="more" id="sideMore">VIEW DETAILS <em>→</em></button>
+    <span class="vert">DR / HARARE, ZW</span>
+  </aside>
+</section>
+
+<section class="shop" id="shop">
+  <div class="head reveal"><h2>FEATURED COLLECTION</h2><div class="chips" id="chips"></div></div>
+  <p class="notice" id="notice" hidden></p>
+  <div class="grid" id="grid" aria-live="polite"></div>
+</section>
+
+<section class="tiles">
+  <a class="tile reveal" href="#shop" data-cat="T-Shirts"><img src="look4.jpg" alt=""><div><b>DR</b><h3>T-SHIRTS</h3><span>SHOP NOW →</span></div></a>
+  <a class="tile reveal" href="#shop" data-cat="Beanies"><img src="look2.jpg" alt=""><div><b>DR</b><h3>BEANIES</h3><span>SHOP NOW →</span></div></a>
+  <a class="tile reveal" href="#shop" data-cat="Caps"><img src="look6.jpg" alt=""><div><b>DR</b><h3>CAPS</h3><span>SHOP NOW →</span></div></a>
+</section>
+
+<section class="look" id="lookbook">
+  <div class="head reveal"><h2>LOOKBOOK</h2><div class="social" id="social"></div></div>
+  <div class="strip" id="strip">
+    <button class="reveal"><img src="look1.jpg" alt="Shirt print detail"></button>
+    <button class="reveal"><img src="look2.jpg" alt="Beanie detail"></button>
+    <button class="reveal"><img src="look3.jpg" alt="Cap front"></button>
+    <button class="reveal"><img src="look4.jpg" alt="Harare skyline print"></button>
+    <button class="reveal"><img src="look5.jpg" alt="Neck label"></button>
+    <button class="reveal"><img src="look6.jpg" alt="Cap badge detail"></button>
+  </div>
+</section>
+
+<section class="story" id="about">
+  <div class="story-img"><b class="logo">DRUGGER<span>RECORDS</span></b><small>EST. HARARE, ZIMBABWE</small></div>
+  <div class="story-copy reveal">
+    <small>OUR STORY</small>
+    <h2>MAKING AFRICA<br>GREAT AGAIN</h2>
+    <p>Drugger Records carries the sound and the streets of Harare onto what you wear.</p>
+    <a class="btn" href="#contact">GET IN TOUCH <em>→</em></a>
+  </div>
+  <ul class="perks">
+    <li class="reveal"><i>◈</i><div><b>HARARE ROOTS</b><span>Designed around our city</span></div></li>
+    <li class="reveal"><i>✆</i><div><b>WHATSAPP ORDERS</b><span>Chat to us directly</span></div></li>
+    <li class="reveal"><i>✦</i><div><b>LABEL MERCH</b><span>Drugger Records pieces</span></div></li>
+    <li class="reveal"><i>⇄</i><div><b>SIMPLE PAYMENT</b><span>Arranged in the chat</span></div></li>
+  </ul>
+</section>
+
+<section class="loop" id="contact">
+  <div><h2>STAY IN THE LOOP</h2><p>Get updates on new drops. Or <a id="waLink" target="_blank" rel="noopener">message us on WhatsApp</a> (+263 71 342 3343).</p></div>
+  <form id="sub"><input type="email" required maxlength="200" placeholder="Enter your email address" aria-label="Email address"><button>SUBSCRIBE →</button></form>
+</section>
+</main>
+
+<footer>
+  <a class="logo" href="#home">DRUGGER<span>RECORDS</span></a><small>WEAR YOUR SOUND</small>
+  <nav><a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <p>© <span id="year"></span> Drugger Records. All rights reserved.</p>
+</footer>
+
+<div class="shade" id="shade" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Shopping cart" inert>
+  <header><h2>YOUR CART</h2><button class="x" data-close aria-label="Close">×</button></header>
+  <ul id="lines"></ul>
+  <footer>
+    <div class="total"><span>TOTAL</span><b id="total">$0</b></div>
+    <button class="btn solid" id="checkout">CHECKOUT ON WHATSAPP</button>
+    <button class="btn" data-close>CONTINUE SHOPPING</button>
+  </footer>
+</aside>
+
+<dialog id="detail"><button class="x" data-shut aria-label="Close">×</button><div id="detailBody"></div></dialog>
+<dialog id="login">
+  <button class="x" data-shut aria-label="Close">×</button>
+  <form id="loginForm">
+    <b class="logo">DRUGGER<span>RECORDS</span></b>
+    <h2>ADMIN LOGIN</h2>
+    <label id="emailRow">Email<input name="email" type="email" autocomplete="username"></label>
+    <label>Password<input name="password" type="password" required autocomplete="current-password"></label>
+    <p class="err" role="alert"></p>
+    <button class="btn solid">LOG IN</button>
+  </form>
+</dialog>
+
+<script src="supabase.js"></script>
+<script src="config.js"></script>
+<script src="common.js"></script>
+<script src="shop.js"></script>
+</body>
+</html>
